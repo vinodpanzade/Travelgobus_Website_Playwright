@@ -1,0 +1,36 @@
+
+{
+  "compilerOptions": {
+    "target": "ES2020",
+    "module": "node16",
+    "moduleResolution": "node16",
+    "esModuleInterop": true,
+    "strict": false,
+    "skipLibCheck": true,
+    "resolveJsonModule": true,
+    "types": ["node"]
+  },
+  "include": [
+    "features/**/*.ts",
+    "pages/**/*.ts",
+    "support/**/*.ts",
+    "playwright.config.ts"
+  ]
+}
+
+
+
+/*
+tsconfig.json – TypeScript configuration
+Purpose: Tells TypeScript how to understand and compile your code.
+- target: ES2020 – Uses modern JavaScript features.
+- module: node16 – Uses Node.js module system.
+- moduleResolution: node16 – Finds imported files and packages.
+- esModuleInterop: true – Allows easier imports.
+- strict: false – Disables strict TypeScript checking.
+- skipLibCheck: true – Skips checking library type definitions.
+- resolveJsonModule: true – Allows importing JSON files.
+- types: ["node"] – Enables Node.js types.
+- include – Specifies which folders TypeScript should check.
+
+*/
