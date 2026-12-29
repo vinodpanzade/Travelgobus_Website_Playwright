@@ -9,6 +9,7 @@ export class Routes_Page{
   readonly buslist:Locator;
   readonly cardfare:Locator;
   readonly brand:Locator;
+  // this is page ka code
 
 
   constructor(page:Page){
@@ -98,6 +99,7 @@ export class Routes_Page{
 
     }
 
+    //new build will push
     
 
 
