@@ -2,6 +2,8 @@ import {Page,Locator,expect} from "@playwright/test";
 
 export class Bus_booking_Page{
 
+
+   //bus booking code
     readonly page:Page;
     readonly heading:Locator;
     readonly routegrid:Locator;

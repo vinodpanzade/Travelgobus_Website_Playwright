@@ -2,6 +2,7 @@ import { Page, Locator, expect } from '@playwright/test'
 
 export class Home_Page {
 
+  //home ka page code
   readonly page: Page;
   readonly logo: Locator;
   readonly searchform: Locator;
