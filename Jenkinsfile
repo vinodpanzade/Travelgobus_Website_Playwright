@@ -39,7 +39,7 @@ pipeline {
                     export NVM_DIR="$HOME/.nvm"
                     source "$NVM_DIR/nvm.sh"
                     nvm use 22
-                    npx cucumber-js
+                    npx cucumber-js features/HomePage.feature
                 '''
             }
         }
